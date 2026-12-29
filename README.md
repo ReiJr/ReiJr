@@ -28,7 +28,7 @@ Building production-grade **Microsoft Azure AI** and **NVIDIA AI** architectures
 | Project | Contribution | Status | Highlights |
 | :--- | :--- | :---: | :--- |
 | **`NVIDIA/skills`** | [PR #1103](https://github.com/NVIDIA/skills/pull/1103) | **Merged** | Added verified installation docs for Gemini CLI and Google Antigravity (`skills` CLI) across `README.md` and `docs/advanced-install.mdx`. |
-| **`Azure/awesome-azd`** | [PR #1170](https://github.com/Azure/awesome-azd/pull/1170) | **Open (QA)** | Official submission of `azd-aks-kaito-finops-starter` to the Microsoft Awesome AZD gallery (live-tested end-to-end with `azd up` and `azd down`). |
+| **`Azure/awesome-azd`** | [PR #1170](https://github.com/Azure/awesome-azd/pull/1170) | **Merged** | Official inclusion of `azd-aks-kaito-finops-starter` in the Microsoft Awesome AZD gallery (live-tested end-to-end with `azd up`/`azd down` and Microsoft QA sign-off). |
 | **`microsoft/skills`** | [PR #555](https://github.com/microsoft/skills/pull/555) | **Open** | Fixed swapped `row_window_session()` arguments and duplicate `SessionStart` (`SEM0034`) errors in the official KQL skill, verified live in Azure Monitor Log Analytics. |
 | **`microsoft/skills`** | [PR #556](https://github.com/microsoft/skills/pull/556) | **Open** | Fixed broken relative workflow and onboarding template links in `skill-creator`, `wiki-onboarding`, and `README.md`. |
 | **`kaito-project/kaito-cookbook`** | [PR #15](https://github.com/kaito-project/kaito-cookbook/pull/15) / [Issue #14](https://github.com/kaito-project/kaito-cookbook/issues/14) | **Open** | End-to-end AKS KAITO + NVIDIA DCGM + Azure Managed Prometheus + Grafana + `vLLM` KV-Cache FinOps observability recipe. |
